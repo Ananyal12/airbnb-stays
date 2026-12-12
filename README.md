@@ -4,13 +4,13 @@ A responsive short-stay marketplace prototype built for the full-stack assignmen
 
 ## Stack
 
-- Frontend: Next.js 14, React, TypeScript, CSS, Lucide icons
+- Frontend: Next.js 16, React 19, TypeScript, CSS, Lucide icons
 - Backend: FastAPI, SQLAlchemy 2, SQLite
 - Database: `backend/stays.db` is generated on first API launch
 
 ## Run locally
 
-Requirements: Node.js 18+ and Python 3.10+.
+Requirements: Node.js 20.9+ and Python 3.10+.
 
 ```bash
 # terminal 1 — frontend
