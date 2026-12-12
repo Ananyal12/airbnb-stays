@@ -2,6 +2,8 @@
 
 A responsive short-stay marketplace prototype built for the full-stack assignment. It includes a photo-forward explore page, search and category filters, listing detail and mock checkout, trips, and host listing CRUD. The UI uses original copy and seeded sample content with Unsplash-hosted imagery.
 
+**Live demo:** [https://airbnb-stays-rho.vercel.app](https://airbnb-stays-rho.vercel.app)
+
 ## Stack
 
 - Frontend: Next.js 16, React 19, TypeScript, CSS, Lucide icons
